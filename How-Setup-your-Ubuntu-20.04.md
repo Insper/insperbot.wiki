@@ -1,5 +1,3 @@
-# How Setup your Ubuntu 20.04
-
 ### We are going to do install:
 
 - [ ]  OpenCV 4.5+
