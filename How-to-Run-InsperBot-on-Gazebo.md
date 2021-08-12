@@ -1,4 +1,3 @@
-# How to Run InsperBot on Gazebo
 
 **NOTE:** This instruction was tested on Linux with Ubuntu 20.04 and ROS1 Noetic.
 
