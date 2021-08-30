@@ -8,7 +8,7 @@
 Run in your terminal:
 
 ```bash
-sh -c "$(curl -fsSL [https://raw.githubusercontent.com/Insper/404/master/scripts_robotica/install_ros_noetic.sh](https://raw.githubusercontent.com/Insper/404/master/scripts_robotica/install_ros_noetic.sh))"
+sh -c "$(curl -fsSL https://raw.githubusercontent.com/Insper/404/master/scripts_robotica/install_ros_noetic.sh)"
 ```
 
 ## To do step by step:
